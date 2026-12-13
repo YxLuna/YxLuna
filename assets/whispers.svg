@@ -48,7 +48,7 @@
     <g opacity="0">
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.031;0.203;0.25;1" dur="32s" begin="24s" repeatCount="indefinite"/>
       <text x="420" y="94"  font-size="22" font-style="italic" fill="#c0caf5" letter-spacing="2">Per aspera ad astra.</text>
-      <text x="420" y="128" font-size="16" fill="#7aa2f7" letter-spacing="4">越过艰险，抵达群星</text>
+      <text x="420" y="128" font-size="16" fill="#7aa2f7" letter-spacing="2" font-style="italic">Through hardships to the stars</text>
       <text x="420" y="162" font-size="15" fill="#e6b75c" letter-spacing="1">— Latin proverb</text>
     </g>
   </g>

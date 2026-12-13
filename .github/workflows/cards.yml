@@ -36,8 +36,10 @@ jobs:
           )
           failed=0
           for name in "${!CARDS[@]}"; do
+            # strip anything the server prints before the SVG (e.g. PHP deprecation notices)
             if curl -fsSL --retry 4 --retry-delay 10 --retry-all-errors -m 60 -o tmp.svg "${CARDS[$name]}" \
-               && grep -q '<svg' tmp.svg \
+               && perl -0pi -e 's/\A.*?(?=<\?xml|<svg)//s' tmp.svg \
+               && head -c 5 tmp.svg | grep -qE '^<(svg|\?xml)' \
                && ! grep -qiE 'something went wrong|rate limit|could not (fetch|resolve)' tmp.svg; then
               mv tmp.svg "$name"; echo "ok   $name"
             else

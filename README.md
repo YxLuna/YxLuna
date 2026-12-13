@@ -14,7 +14,7 @@
 
 <br/>
 
-<img width="100%" src="assets/section-about.svg" alt="About This Tiny Planet · 这颗小星球" />
+<img width="100%" src="assets/section-about.svg" alt="About This Tiny Planet" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YxLuna/YxLuna/output/github-snake-dark.svg" />
@@ -33,7 +33,7 @@ motto:      "Per aspera ad astra"
 
 <br clear="right"/>
 
-<img width="100%" src="assets/section-tools.svg" alt="Constellation of Tools · 工具星座" />
+<img width="100%" src="assets/section-tools.svg" alt="Constellation of Tools" />
 
 <div align="center">
 
@@ -43,7 +43,7 @@ motto:      "Per aspera ad astra"
 
 <br/>
 
-<img width="100%" src="assets/section-projects.svg" alt="Voyage Logs · 航行日志" />
+<img width="100%" src="assets/section-projects.svg" alt="Voyage Logs" />
 
 <div align="center">
 
@@ -54,7 +54,7 @@ motto:      "Per aspera ad astra"
 
 <br/>
 
-<img width="100%" src="assets/section-activity.svg" alt="Cosmic Activity · 星海航迹" />
+<img width="100%" src="assets/section-activity.svg" alt="Cosmic Activity" />
 
 <div align="center">
 
@@ -73,7 +73,7 @@ motto:      "Per aspera ad astra"
 
 <br/>
 
-<img width="100%" src="assets/section-whispers.svg" alt="Whispers from the Stars · 星语呢喃" />
+<img width="100%" src="assets/section-whispers.svg" alt="Whispers from the Stars" />
 
 <div align="center">
 
@@ -83,7 +83,7 @@ motto:      "Per aspera ad astra"
 
 <br/>
 
-<img width="100%" src="assets/section-contact.svg" alt="Reach Out Across the Void · 跨越星海找到我" />
+<img width="100%" src="assets/section-contact.svg" alt="Reach Out Across the Void" />
 
 <div align="center">
 
