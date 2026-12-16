@@ -129,7 +129,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="122.11"
+          width="122.07"
           height="8"
           fill="#3178c6"
         />
@@ -137,9 +137,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="122.11"
+          x="122.07"
           y="0"
-          width="53.93"
+          width="53.94"
           height="8"
           fill="#f1e05a"
         />
@@ -147,7 +147,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="176.04"
+          x="176.01"
           y="0"
           width="44.3"
           height="8"
@@ -157,9 +157,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="220.33999999999997"
+          x="220.31"
           y="0"
-          width="24.67"
+          width="24.68"
           height="8"
           fill="#e34c26"
         />
@@ -167,9 +167,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="245.01"
+          x="244.99"
           y="0"
-          width="13.02"
+          width="13.04"
           height="8"
           fill="#663399"
         />
@@ -189,7 +189,7 @@
           data-testid="lang-progress"
           x="248.91"
           y="0"
-          width="10.76"
+          width="10.77"
           height="8"
           fill="#dea584"
         />
@@ -197,7 +197,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="249.67"
+          x="249.68"
           y="0"
           width="10.32"
           height="8"
@@ -210,14 +210,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 48.84%
+        TypeScript 48.83%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 21.57%
+        JavaScript 21.58%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -238,7 +238,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 1.21%
+        CSS 1.22%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
