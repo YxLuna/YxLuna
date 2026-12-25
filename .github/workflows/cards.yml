@@ -27,7 +27,7 @@ jobs:
           STATS=https://github-readme-stats-yxlunas-projects.vercel.app
           PAL="bg_color=0d1117&title_color=e6b75c&text_color=c0caf5&hide_border=true"
           declare -A CARDS=(
-            [stats.svg]="$STATS/api?username=YxLuna&show_icons=true&theme=tokyonight&icon_color=7aa2f7&include_all_commits=true&count_private=true&$PAL"
+            [stats.svg]="$STATS/api?username=YxLuna&custom_title=YxLuna%27s%20GitHub%20Stats&show_icons=true&theme=tokyonight&icon_color=7aa2f7&include_all_commits=true&count_private=true&$PAL"
             [top-langs.svg]="$STATS/api/top-langs/?username=YxLuna&layout=compact&theme=tokyonight&langs_count=8&$PAL"
             [pin-yx-mind-release.svg]="$STATS/api/pin/?username=YxLuna&repo=yx-mind-release&icon_color=7aa2f7&$PAL"
             [pin-MusicPlayer.svg]="$STATS/api/pin/?username=YxLuna&repo=MusicPlayer&icon_color=7aa2f7&$PAL"
